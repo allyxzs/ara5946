@@ -1,0 +1,10 @@
+name: ara5946
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Field Climate & Seasons Organizer — Record of frost, hail and dry spells (ARA 5946, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5946:
+    main: src/main.cr
